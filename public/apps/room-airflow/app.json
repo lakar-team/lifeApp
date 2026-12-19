@@ -1,0 +1,10 @@
+{
+  "name": "Room Airflow Simulator",
+  "slug": "room-airflow",
+  "path": "/apps/room-airflow/",
+  "icon": "fan",
+  "description": "Sketch a room of any shape, place ceiling cassette ACs, supply and exhaust grilles, beds and door gaps, and watch a quick 3D airflow simulation as air speed, temperature or air age in plan, sections and 3D.",
+  "status": "live",
+  "sort_order": 25,
+  "tags": ["hvac", "engineering", "ac", "ventilation", "airflow", "cfd", "simulation"]
+}
